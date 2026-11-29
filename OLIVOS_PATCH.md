@@ -82,6 +82,17 @@ keeps keyboard input working because WebView2 focuses its own input host when
 `SendMouseInput` is called. Verified with two HTML selects and a text input on
 WebView2 runtime 158.
 
+### 5. Linux Clang compatibility
+
+- File: `flutter_inappwebview_linux/linux/CMakeLists.txt`
+- Change: only add `-Wno-deprecated-literal-operator` when the compiler supports
+  it.
+
+The flag was introduced in Clang 17. Ubuntu 22.04 ships Clang 14, where the
+unknown option becomes a build error because `-Werror` is active. Probe the flag
+with `-Werror` first and skip it on older compilers; nlohmann/json warnings are
+otherwise harmless.
+
 ## Upstream status (checked 2026-11-26)
 
 - The upstream repository has had no code commit since 2026-02-10.
