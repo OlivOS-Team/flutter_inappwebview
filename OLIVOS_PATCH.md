@@ -93,6 +93,16 @@ unknown option becomes a build error because `-Werror` is active. Probe the flag
 with `-Werror` first and skip it on older compilers; nlohmann/json warnings are
 otherwise harmless.
 
+### 6. Linux WPE theme-color compatibility
+
+- File: `flutter_inappwebview_linux/linux/in_app_webview/in_app_webview.cc`
+- Change: guard `webkit_web_view_get_theme_color` with
+  `WEBKIT_CHECK_VERSION(2, 50, 0)`.
+
+The function was added in WPE WebKit 2.50. Debian 13 ships WPE WebKit 2.48, where
+the call fails to compile. The getter is not used by the Companion; older WPE
+returns "no theme color" instead.
+
 ## Upstream status (checked 2026-11-26)
 
 - The upstream repository has had no code commit since 2026-02-10.
