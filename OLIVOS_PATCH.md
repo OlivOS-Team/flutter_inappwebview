@@ -103,6 +103,22 @@ The function was added in WPE WebKit 2.50. Debian 13 ships WPE WebKit 2.48, wher
 the call fails to compile. The getter is not used by the Companion; older WPE
 returns "no theme color" instead.
 
+### 7. Windows WebView host and popup alignment
+
+- File:
+  `flutter_inappwebview_windows/windows/in_app_webview/in_app_webview.cpp`
+- Change: position the `WS_CHILD` WebView host using Flutter-view-relative
+  coordinates, and call `NotifyParentWindowPositionChanged()` after moving or
+  resizing it.
+
+Patch 1 changed the host from an owned top-level window to a child of the
+Flutter view, but `setPosition` still added the Flutter window's screen origin
+to the position. Moving the window to nonzero screen coordinates (or a
+secondary monitor) pushed tooltips, context menus and IME candidate windows away
+from the mouse by the window origin. Child coordinates are already relative to
+the parent, and WebView2 also needs the notification to re-anchor its native
+popups after the host moves.
+
 ## Upstream status (checked 2026-11-26)
 
 - The upstream repository has had no code commit since 2026-02-10.

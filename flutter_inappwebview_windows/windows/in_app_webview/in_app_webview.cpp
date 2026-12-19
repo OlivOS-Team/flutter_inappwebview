@@ -3613,6 +3613,7 @@ namespace flutter_inappwebview_plugin
       if (webViewController->put_Bounds(bounds) != S_OK) {
         std::cerr << "Setting webview bounds failed." << std::endl;
       }
+      webViewController->NotifyParentWindowPositionChanged();
 
       if (surfaceSizeChangedCallback_) {
         surfaceSizeChangedCallback_(width, height);
@@ -3631,22 +3632,24 @@ namespace flutter_inappwebview_plugin
       auto scaled_x = static_cast<int>(x * scale_factor);
       auto scaled_y = static_cast<int>(y * scale_factor);
 
-      auto titleBarHeight = ((GetSystemMetrics(SM_CYCAPTION) + GetSystemMetrics(SM_CYFRAME)) * scale_factor) + GetSystemMetrics(SM_CXPADDEDBORDER);
-      auto borderWidth = (GetSystemMetrics(SM_CXBORDER) + GetSystemMetrics(SM_CXPADDEDBORDER)) * scale_factor;
-
-      RECT flutterWindowRect;
-      HWND flutterWindowHWnd = plugin->registrar->GetView()->GetNativeWindow();
-      GetWindowRect(flutterWindowHWnd, &flutterWindowRect);
-
+      // The WebView host is a WS_CHILD of the Flutter view (see the OlivOS
+      // patch in in_app_webview_manager.cpp), so SetWindowPos expects coordinates
+      // relative to that parent. The old implementation added the Flutter
+      // window's screen origin as if the host were still an owned top-level
+      // window, which offset tooltips, menus and IME candidates by the window
+      // position (especially on secondary monitors).
       HWND webViewHWnd;
       if (succeededOrLog(webViewController->get_ParentWindow(&webViewHWnd))) {
         ::SetWindowPos(webViewHWnd,
           nullptr,
-          static_cast<int>(flutterWindowRect.left + scaled_x - borderWidth),
-          static_cast<int>(flutterWindowRect.top + scaled_y - titleBarHeight),
+          scaled_x,
+          scaled_y,
           0, 0,
           SWP_NOZORDER | SWP_NOSIZE | SWP_NOACTIVATE);
       }
+      // Keep WebView2 popups (tooltips, context menus, IME candidates) anchored
+      // to the host window after it moves.
+      webViewController->NotifyParentWindowPositionChanged();
     }
   }
 
