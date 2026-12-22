@@ -48,6 +48,7 @@ public class PlatformUtil extends ChannelDelegateImpl {
     }
   }
 
+  @SuppressWarnings("deprecation")
   public static Locale getLocaleFromString(@Nullable String locale) {
     if (locale == null) {
       return Locale.US;
