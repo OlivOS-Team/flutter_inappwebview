@@ -53,6 +53,7 @@ import java.util.Map;
 
 import io.flutter.plugin.common.MethodChannel;
 
+@SuppressWarnings({"deprecation", "unchecked"})
 public class InAppBrowserActivity extends AppCompatActivity implements InAppBrowserDelegate, Disposable {
   protected static final String LOG_TAG = "InAppBrowserActivity";
   public static final String METHOD_CHANNEL_NAME_PREFIX = "com.pichillilorenzo/flutter_inappbrowser_";

@@ -22,6 +22,7 @@ import io.flutter.plugin.common.MethodCall;
 import io.flutter.plugin.common.MethodChannel;
 
 @RequiresApi(api = Build.VERSION_CODES.N)
+@SuppressWarnings({"deprecation", "unchecked"})
 public class ServiceWorkerChannelDelegate extends ChannelDelegateImpl {
   @Nullable
   private ServiceWorkerManager serviceWorkerManager;

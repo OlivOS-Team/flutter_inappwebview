@@ -11,6 +11,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+@SuppressWarnings({"deprecation", "unchecked"})
 public class TracingSettings implements ISettings<TracingController> {
 
   public static final String LOG_TAG = "TracingSettings";

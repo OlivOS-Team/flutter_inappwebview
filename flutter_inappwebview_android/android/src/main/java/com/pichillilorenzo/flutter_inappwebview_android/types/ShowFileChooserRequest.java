@@ -13,6 +13,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Objects;
 
+@SuppressWarnings({"deprecation", "unchecked"})
 public class ShowFileChooserRequest {
   private int mode;
   @NonNull

@@ -58,6 +58,7 @@ import javax.net.ssl.SSLHandshakeException;
 
 import io.flutter.plugin.common.MethodChannel;
 
+@SuppressWarnings({"deprecation", "unchecked"})
 public class Util {
 
   static final String LOG_TAG = "Util";

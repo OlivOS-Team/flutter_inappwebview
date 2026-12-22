@@ -71,6 +71,7 @@ import java.util.Map;
 
 import io.flutter.plugin.common.PluginRegistry;
 
+@SuppressWarnings({"deprecation", "unchecked"})
 public class InAppWebViewChromeClient extends WebChromeClient implements PluginRegistry.ActivityResultListener, ActivityResultListener {
 
   protected static final String LOG_TAG = "IABWebChromeClient";

@@ -14,6 +14,7 @@ import java.util.ArrayList;
  * https://github.com/flutter/plugins/blob/master/packages/webview_flutter/android/src/main/java/io/flutter/plugins/webviewflutter/DisplayListenerProxy.java
  */
 @TargetApi(Build.VERSION_CODES.KITKAT)
+@SuppressWarnings({"deprecation", "unchecked"})
 public
 class DisplayListenerProxy {
     private static final String TAG = "DisplayListenerProxy";

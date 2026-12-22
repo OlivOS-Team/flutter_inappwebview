@@ -36,6 +36,7 @@ import java.util.Map;
 
 import io.flutter.plugin.common.MethodChannel;
 
+@SuppressWarnings({"deprecation", "unchecked"})
 public class ChromeCustomTabsActivity extends Activity implements Disposable {
   protected static final String LOG_TAG = "CustomTabsActivity";
   public static final String METHOD_CHANNEL_NAME_PREFIX = "com.pichillilorenzo/flutter_chromesafaribrowser_";

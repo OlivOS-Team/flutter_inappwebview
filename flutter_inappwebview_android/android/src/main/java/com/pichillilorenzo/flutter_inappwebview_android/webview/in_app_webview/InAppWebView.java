@@ -116,6 +116,7 @@ import java.util.UUID;
 
 import io.flutter.plugin.common.MethodChannel;
 
+@SuppressWarnings({"deprecation", "unchecked"})
 final public class InAppWebView extends InputAwareWebView implements InAppWebViewInterface {
   private static final String LOG_TAG = "InAppWebView";
   public static final String METHOD_CHANNEL_NAME_PREFIX = "com.pichillilorenzo/flutter_inappwebview_";

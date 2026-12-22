@@ -16,6 +16,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+@SuppressWarnings({"deprecation", "unchecked"})
 public class ChromeCustomTabsSettings implements ISettings<ChromeCustomTabsActivity> {
 
   final static String LOG_TAG = "ChromeCustomTabsSettings";

@@ -8,6 +8,7 @@ import com.pichillilorenzo.flutter_inappwebview_android.Util;
 import java.util.Map;
 import java.util.Objects;
 
+@SuppressWarnings({"deprecation", "unchecked"})
 public class InAppBrowserMenuItem {
   private int id;
 

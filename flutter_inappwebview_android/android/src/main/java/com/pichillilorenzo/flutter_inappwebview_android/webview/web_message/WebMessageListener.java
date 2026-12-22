@@ -29,6 +29,7 @@ import java.util.Set;
 import io.flutter.plugin.common.BinaryMessenger;
 import io.flutter.plugin.common.MethodChannel;
 
+@SuppressWarnings({"deprecation", "unchecked"})
 public class WebMessageListener implements Disposable {
   protected static final String LOG_TAG = "WebMessageListener";
   public static final String METHOD_CHANNEL_NAME_PREFIX = "com.pichillilorenzo/flutter_inappwebview_web_message_listener_";

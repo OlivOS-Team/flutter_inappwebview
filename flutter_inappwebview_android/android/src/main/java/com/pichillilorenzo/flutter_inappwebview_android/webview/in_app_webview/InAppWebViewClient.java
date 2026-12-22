@@ -57,6 +57,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.regex.Matcher;
 
+@SuppressWarnings({"deprecation", "unchecked"})
 public class InAppWebViewClient extends WebViewClient {
 
   protected static final String LOG_TAG = "IAWebViewClient";

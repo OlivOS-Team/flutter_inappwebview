@@ -13,6 +13,7 @@ import java.util.Map;
 import io.flutter.plugin.common.MethodCall;
 import io.flutter.plugin.common.MethodChannel;
 
+@SuppressWarnings({"deprecation", "unchecked"})
 public class WebMessageChannelChannelDelegate extends ChannelDelegateImpl {
   @Nullable
   private WebMessageChannel webMessageChannel;

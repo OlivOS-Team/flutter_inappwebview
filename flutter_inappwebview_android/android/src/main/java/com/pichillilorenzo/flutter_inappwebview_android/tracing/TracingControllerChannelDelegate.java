@@ -16,6 +16,7 @@ import java.util.concurrent.Executors;
 import io.flutter.plugin.common.MethodCall;
 import io.flutter.plugin.common.MethodChannel;
 
+@SuppressWarnings({"deprecation", "unchecked"})
 public class TracingControllerChannelDelegate extends ChannelDelegateImpl {
   @Nullable
   private TracingControllerManager tracingControllerManager;

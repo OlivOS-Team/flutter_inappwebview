@@ -21,6 +21,7 @@ import java.util.Map;
 
 import io.flutter.plugin.common.MethodChannel;
 
+@SuppressWarnings({"deprecation", "unchecked"})
 public class WebViewAssetLoaderExt implements Disposable {
   @Nullable
   public WebViewAssetLoader loader;

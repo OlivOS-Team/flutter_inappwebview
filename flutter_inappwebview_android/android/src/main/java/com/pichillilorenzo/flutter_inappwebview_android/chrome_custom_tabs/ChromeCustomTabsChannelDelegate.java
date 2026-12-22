@@ -19,6 +19,7 @@ import java.util.Map;
 import io.flutter.plugin.common.MethodCall;
 import io.flutter.plugin.common.MethodChannel;
 
+@SuppressWarnings({"deprecation", "unchecked"})
 public class ChromeCustomTabsChannelDelegate extends ChannelDelegateImpl {
   @Nullable
   private ChromeCustomTabsActivity chromeCustomTabsActivity;

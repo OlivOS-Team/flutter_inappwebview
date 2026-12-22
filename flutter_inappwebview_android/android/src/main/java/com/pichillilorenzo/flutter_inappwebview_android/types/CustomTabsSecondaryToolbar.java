@@ -7,6 +7,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 
+@SuppressWarnings({"deprecation", "unchecked"})
 public class CustomTabsSecondaryToolbar {
   @NonNull
   private AndroidResource layout;

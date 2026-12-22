@@ -6,6 +6,7 @@ import androidx.annotation.Nullable;
 import java.util.List;
 import java.util.Map;
 
+@SuppressWarnings({"deprecation", "unchecked"})
 public class PermissionResponse {
   @NonNull
   private List<String> resources;

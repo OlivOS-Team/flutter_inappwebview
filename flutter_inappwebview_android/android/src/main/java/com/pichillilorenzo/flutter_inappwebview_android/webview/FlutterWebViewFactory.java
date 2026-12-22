@@ -15,6 +15,7 @@ import io.flutter.plugin.common.StandardMessageCodec;
 import io.flutter.plugin.platform.PlatformView;
 import io.flutter.plugin.platform.PlatformViewFactory;
 
+@SuppressWarnings({"deprecation", "unchecked"})
 public class FlutterWebViewFactory extends PlatformViewFactory {
   public static final String VIEW_TYPE_ID = "com.pichillilorenzo/flutter_inappwebview";
   private final InAppWebViewFlutterPlugin plugin;

@@ -11,6 +11,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+@SuppressWarnings({"deprecation", "unchecked"})
 public class ProxySettings implements ISettings<ProxyConfig> {
   List<String> bypassRules = new ArrayList<>();
   List<String> directs = new ArrayList<>();

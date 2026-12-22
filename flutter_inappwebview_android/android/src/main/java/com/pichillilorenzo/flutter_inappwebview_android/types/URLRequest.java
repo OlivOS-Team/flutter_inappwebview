@@ -6,6 +6,7 @@ import java.util.Arrays;
 import java.util.HashMap;
 import java.util.Map;
 
+@SuppressWarnings({"deprecation", "unchecked"})
 public class URLRequest {
   @Nullable
   private String url;

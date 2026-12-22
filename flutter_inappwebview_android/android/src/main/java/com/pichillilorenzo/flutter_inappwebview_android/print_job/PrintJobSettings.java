@@ -14,6 +14,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 @RequiresApi(api = Build.VERSION_CODES.KITKAT)
+@SuppressWarnings({"deprecation", "unchecked"})
 public class PrintJobSettings implements ISettings<PrintJobController> {
 
   public static final String LOG_TAG = "PrintJobSettings";

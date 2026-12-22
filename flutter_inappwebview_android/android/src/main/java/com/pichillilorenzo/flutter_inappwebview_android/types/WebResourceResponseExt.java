@@ -12,6 +12,7 @@ import java.util.Arrays;
 import java.util.HashMap;
 import java.util.Map;
 
+@SuppressWarnings({"deprecation", "unchecked"})
 public class WebResourceResponseExt {
   @Nullable
   private String contentType;

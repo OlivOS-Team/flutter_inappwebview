@@ -13,6 +13,7 @@ import java.io.File;
 import java.util.HashMap;
 import java.util.Map;
 
+@SuppressWarnings({"deprecation", "unchecked"})
 public class ProcessGlobalConfigSettings implements ISettings<ProcessGlobalConfig> {
   public static final String LOG_TAG = "ProcessGlobalConfigSettings";
 

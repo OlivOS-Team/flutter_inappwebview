@@ -14,6 +14,7 @@ import java.util.Map;
 import io.flutter.plugin.common.MethodCall;
 import io.flutter.plugin.common.MethodChannel;
 
+@SuppressWarnings({"deprecation", "unchecked"})
 public class ProcessGlobalConfigManager extends ChannelDelegateImpl {
   protected static final String LOG_TAG = "ProcessGlobalConfigM";
   public static final String METHOD_CHANNEL_NAME = "com.pichillilorenzo/flutter_inappwebview_processglobalconfig";
