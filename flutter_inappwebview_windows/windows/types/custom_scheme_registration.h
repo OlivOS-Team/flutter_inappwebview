@@ -3,7 +3,14 @@
 
 #include <flutter/standard_method_codec.h>
 #include <optional>
+#if defined(_MSC_VER)
+#pragma warning(push)
+#pragma warning(disable: 4458)
+#endif
 #include <WebView2EnvironmentOptions.h>
+#if defined(_MSC_VER)
+#pragma warning(pop)
+#endif
 
 namespace flutter_inappwebview_plugin
 {
