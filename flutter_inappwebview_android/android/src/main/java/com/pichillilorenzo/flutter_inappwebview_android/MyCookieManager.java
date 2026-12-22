@@ -27,6 +27,7 @@ import java.util.TimeZone;
 import io.flutter.plugin.common.MethodCall;
 import io.flutter.plugin.common.MethodChannel;
 
+@SuppressWarnings({"deprecation", "unchecked"})
 public class MyCookieManager extends ChannelDelegateImpl {
   protected static final String LOG_TAG = "MyCookieManager";
   public static final String METHOD_CHANNEL_NAME = "com.pichillilorenzo/flutter_inappwebview_cookiemanager";
@@ -59,7 +60,7 @@ public class MyCookieManager extends ChannelDelegateImpl {
           String domain = (String) call.argument("domain");
           String path = (String) call.argument("path");
           String expiresDateString = (String) call.argument("expiresDate");
-          Long expiresDate = (expiresDateString != null ? new Long(expiresDateString) : null);
+          Long expiresDate = (expiresDateString != null ? Long.valueOf(expiresDateString) : null);
           Integer maxAge = (Integer) call.argument("maxAge");
           Boolean isSecure = (Boolean) call.argument("isSecure");
           Boolean isHttpOnly = (Boolean) call.argument("isHttpOnly");

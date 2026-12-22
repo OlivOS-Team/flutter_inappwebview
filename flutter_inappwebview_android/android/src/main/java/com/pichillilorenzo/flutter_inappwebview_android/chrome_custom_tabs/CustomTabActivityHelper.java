@@ -20,6 +20,7 @@ import java.util.Map;
 /**
  * This is a helper class to manage the connection to the Custom Tabs Service.
  */
+@SuppressWarnings({"deprecation", "unchecked"})
 public class CustomTabActivityHelper implements ServiceConnectionCallback {
     private CustomTabsSession mCustomTabsSession;
     private CustomTabsClient mClient;
